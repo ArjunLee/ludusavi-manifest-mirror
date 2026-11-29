@@ -7446,7 +7446,13 @@ $1 Ride:
         - save
       when:
         - os: windows
-    "<winLocalAppData>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/SystemAppData/wgs":
+    "<winLocalAppData>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/Settings":
+      tags:
+        - config
+      when:
+        - os: windows
+          store: microsoft
+    "<winLocalAppData>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/SystemAppData/wgs/<storeUserId>":
       tags:
         - save
       when:
@@ -35259,6 +35265,7 @@ Am I Nima:
     lutris: am-i-nima
     steamExtra:
       - 3317110
+      - 5481970
   installDir:
     Am I Nima: {}
   launch:
@@ -59723,6 +59730,8 @@ Austin Cooper S Racing:
       when:
         - os: windows
 Austin Powers Pinball:
+  id:
+    lutris: austin-powers-pinball
   registry:
     HKEY_LOCAL_MACHINE/SOFTWARE/Wildfire Studios/Austin Powers Pinball:
       tags:
@@ -59734,6 +59743,20 @@ Austin Powers Pinball:
       tags:
         - save
 Australia Did It:
+  files:
+    "<home>/AppData/LocalLow/Team Australia/Australia did it/Saves/*.json":
+      when:
+        - store: steam
+    "<winLocalAppData>/Team Australia/Australia did it/Saves/*.json.bak":
+      when:
+        - store: steam
+  installDir:
+    Australia did it: {}
+  launch:
+    "<base>/Australia did it.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 2396130
 Australian Football Coach:
@@ -156102,6 +156125,22 @@ Cosmic Sugar VR:
     Cosmic Sugar VR: {}
   steam:
     id: 559010
+Cosmic Supremacy:
+  files:
+    "<base>/data/saves":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winLocalAppData>/CosmicSupremacyResurgence":
+      tags:
+        - save
+      when:
+        - os: windows
+  registry:
+    HKEY_CURRENT_USER/Software/CosmicSupremacy:
+      tags:
+        - config
 Cosmic Top Secret:
   cloud:
     steam: true
@@ -276732,6 +276771,10 @@ Flashback 2:
     "<base>/FB2.exe":
       - when:
           - store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Microids/Flashback 2:
+      tags:
+        - config
   steam:
     id: 2008420
 Flashing Lights - Police Fire EMS:
@@ -304389,6 +304432,11 @@ Getting Over It with Bennett Foddy:
             store: steam
     "<base>/GettingOverIt.exe":
       - when:
+          - bit: 64
+            os: windows
+            store: steam
+      - arguments: "-force-d3d11"
+        when:
           - bit: 64
             os: windows
             store: steam
@@ -416115,10 +416163,16 @@ Legoland:
     gog: true
     steam: true
   files:
-    "<winDocuments>/Semisoft/Legrand Legacy/**/*.gd":
+    "<winDocuments>/Semisoft/Legrand Legacy/Save */Save.gd":
+      tags:
+        - save
       when:
         - os: windows
-          store: steam
+    "<winDocuments>/Semisoft/Legrand Legacy/Setting/GameSetting.gd":
+      tags:
+        - config
+      when:
+        - os: windows
   gog:
     id: 1335936125
   installDir:
@@ -561968,6 +562022,8 @@ Pro Office Calculator:
   steam:
     id: 914430
 Pro Pinball Ultra:
+  id:
+    lutris: pro-pinball-ultra
   installDir:
     Pro Pinball Ultra: {}
   launch:
@@ -561996,12 +562052,18 @@ Pro Pinball Ultra:
 "Pro Pinball: Big Race USA":
   gog:
     id: 1207658735
+  id:
+    lutris: pro-pinball-big-race-usa
 "Pro Pinball: Fantastic Journey":
   gog:
     id: 1207658736
+  id:
+    lutris: pro-pinball-fantastic-journey
 "Pro Pinball: Timeshock!":
   gog:
     id: 1207658737
+  id:
+    lutris: pro-pinball-timeshock
 Pro Rally 2001:
   files:
     "<base>/Data/Save":
@@ -574254,6 +574316,28 @@ Quiet Godo:
             store: steam
   steam:
     id: 1455380
+Quiet Rehabilitation:
+  cloud:
+    steam: true
+  files:
+    "<base>/qr/save/*.*":
+      when:
+        - store: steam
+  installDir:
+    Quiet Rehabilitation: {}
+  launch:
+    "<base>/hl2.exe":
+      - arguments: "-steam -game qr"
+        when:
+          - os: windows
+            store: steam
+    "<base>/hl2.sh":
+      - arguments: "-steam -game qr"
+        when:
+          - os: linux
+            store: steam
+  steam:
+    id: 1420310
 Quiet Sleep:
   installDir:
     Quiet Sleep: {}
@@ -604173,17 +604257,17 @@ Robinson Crusoe and the Cursed Pirates:
     id: 579820
 Roblox:
   files:
-    "<winLocalAppData>/Packages/ROBLOXCORPORATION.ROBLOX_55nm5eh3cm0pr/LocalState/GlobalBasicSettings_13.xml":
-      tags:
-        - config
-      when:
-        - os: windows
-          store: microsoft
     "<winLocalAppData>/Roblox/GlobalBasicSettings_13.xml":
       tags:
         - config
       when:
         - os: windows
+    "<winLocalAppData>/RobloxPCGDK/GlobalBasicSettings_13.xml":
+      tags:
+        - config
+      when:
+        - os: windows
+          store: microsoft
   id:
     lutris: roblox
 Robo Boop:
@@ -612323,6 +612407,18 @@ Ruine:
             store: steam
   steam:
     id: 1276790
+Ruined Nurse:
+  cloud:
+    steam: true
+  installDir:
+    Ruined Nurse: {}
+  launch:
+    "<base>/RuinedNurse.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 2785280
 Ruiner:
   cloud:
     epic: true
@@ -629426,6 +629522,18 @@ Seals of the Bygone:
         - os: windows
   id:
     lutris: search-and-rescue-vietnam-med-evac
+Search and Rescue 2:
+  files:
+    "<base>/dat":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/saves":
+      tags:
+        - save
+      when:
+        - os: windows
 Search and Rescue 3:
   files:
     "<base>/dat":
@@ -666062,7 +666170,7 @@ Sonic Rumble Party:
       when:
         - os: windows
   id:
-    lutris: sonic-rumble
+    lutris: sonic-rumble-party
   installDir:
     SonicRumble: {}
   launch:
@@ -688980,6 +689088,7 @@ Starship Troopers - Terran Command:
       when:
         - os: windows
   id:
+    lutris: starship-troopers-extermination
     steamExtra:
       - 3205210
       - 3205220
@@ -689024,6 +689133,7 @@ Starship Troopers - Terran Command:
       - 1418607390
       - 1649592488
       - 1762634820
+    lutris: starship-troopers-terran-command
     steamExtra:
       - 1753940
       - 2139990
@@ -689059,6 +689169,8 @@ Starship Troopers - Terran Command:
         - os: windows
   gog:
     id: 1766747976
+  id:
+    lutris: starship-troopers-ultimate-bug-war
   installDir:
     StarshipTroopers_UltimateBugWar: {}
   launch:
@@ -710734,6 +710846,11 @@ Supercharged Robot VULKAISER:
             store: steam
   steam:
     id: 349680
+Supercross Kings:
+  registry:
+    HKEY_CURRENT_USER/SOFTWARE/The Dawn Interactive/Supercross Kings/1.00:
+      tags:
+        - config
 Superdimension Neptune VS Sega Hard Girls:
   cloud:
     steam: true
@@ -784415,6 +784532,9 @@ Thymesia:
       - 1767174291
       - 2064196756
     lutris: thymesia
+    steamExtra:
+      - 2117330
+      - 2118360
   installDir:
     Thymesia: {}
   launch:
