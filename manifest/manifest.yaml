@@ -268422,6 +268422,12 @@ Fearwoods:
     lutris: fearwoods
     steamExtra:
       - 4025550
+  installDir:
+    Fearwoods: {}
+  launch:
+    "<base>/Fearwoods/Binaries/Win64/Fearwoods-Win64-Shipping.exe":
+      - when:
+          - store: steam
   steam:
     id: 3296990
 "Feast Your Eyes: Little Marshmallow":
@@ -445627,6 +445633,8 @@ Marathon:
         - config
       when:
         - os: windows
+  id:
+    lutris: marathon
   installDir:
     Classic Marathon: {}
   launch:
@@ -445692,6 +445700,8 @@ Marathon (2026):
         - config
       when:
         - os: windows
+  id:
+    lutris: marathon-2-durandal
   installDir:
     Classic Marathon 2: {}
   launch:
@@ -445732,6 +445742,8 @@ Marathon Infinity:
         - config
       when:
         - os: windows
+  id:
+    lutris: marathon-infinity
   installDir:
     Classic Marathon Infinity: {}
   launch:
@@ -480120,6 +480132,8 @@ MudRunner:
   steam:
     id: 675010
 "Mudang: Two Hearts":
+  id:
+    lutris: mudang-two-hearts
   steam:
     id: 2889030
 Mudborne:
@@ -538007,6 +538021,35 @@ Pendula Swing Episode 1 - Tired and Retired:
 Pengame:
   steam:
     id: 494240
+Penguin Colony:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/ORIGAME DIGITAL/Penguin Colony":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/ORIGAME DIGITAL/Penguin Colony/PenguinColonySettings.es3":
+      tags:
+        - config
+      when:
+        - os: windows
+  gog:
+    id: 1793716431
+  id:
+    steamExtra:
+      - 5252670
+      - 5289930
+  installDir:
+    PenguinColony: {}
+  launch:
+    "<base>/Penguin Colony.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 3695930
 Penguin Kelvin:
   files:
     "<base>/current.sav":
@@ -572079,6 +572122,9 @@ Quadrilateral Cowboy:
             store: steam
   steam:
     id: 240440
+Quadrillion Carrots:
+  steam:
+    id: 5152560
 Quake:
   cloud:
     steam: true
@@ -678466,6 +678512,12 @@ Spirited Drive:
         - save
       when:
         - os: windows
+    "<xdgData>/Spirited Drive":
+      tags:
+        - config
+        - save
+      when:
+        - os: linux
 Spirited Heart Deluxe:
   cloud:
     steam: true
@@ -691126,17 +691178,17 @@ SteamWorld Dig 2:
         - save
       when:
         - os: mac
-    "<winDocuments>/My Games/SteamWorld Dig 2/*.cfg":
+    "<winDocuments>/My Games/SteamWorld Dig 2/<storeUserId>/*.cfg":
       tags:
         - config
       when:
         - os: windows
-    "<winDocuments>/My Games/SteamWorld Dig 2/*.dat":
+    "<winDocuments>/My Games/SteamWorld Dig 2/<storeUserId>/*.dat":
       tags:
         - save
       when:
         - os: windows
-    "<winDocuments>/My Games/SteamWorld Dig 2/*.xml":
+    "<winDocuments>/My Games/SteamWorld Dig 2/<storeUserId>/*.xml":
       tags:
         - config
       when:
@@ -721973,6 +722025,35 @@ Take the Dream IX:
             store: steam
   steam:
     id: 428870
+Take-Out Weight Curling 2:
+  files:
+    "<base>/Data/*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/Data/options.twc":
+      tags:
+        - config
+      when:
+        - os: windows
+Take-out Weight Curling:
+  files:
+    "<base>/Data/*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/Data/index.twc":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Data/options.twc":
+      tags:
+        - config
+      when:
+        - os: windows
 "Takedown: Red Sabre":
   files:
     "<winDocuments>/My Games/UnrealEngine3/TakedownGame/Config":
@@ -789397,6 +789478,8 @@ Titanic VR:
           store: steam
   gog:
     id: 1792718486
+  id:
+    lutris: titanic-adventure-out-of-time
   installDir:
     Titanic - Adventure Out Of Time: {}
   steam:
@@ -827129,6 +827212,18 @@ Valortha:
             store: steam
   steam:
     id: 785850
+"Valthirian Arc: Hero School Story 2":
+  cloud:
+    steam: true
+  installDir:
+    Valthirian Arc Hero School Story 2: {}
+  launch:
+    "<base>/VAHSS4.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 1453640
 Valzar:
   cloud:
     steam: true
@@ -843445,9 +843540,37 @@ Warhalla:
   steam:
     id: 285190
 "Warhammer 40,000: Dawn of War IV":
+  files:
+    "<winDocuments>/DawnOfWar4/Savegames":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winDocuments>/DawnOfWar4/Schemes":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winDocuments>/DawnOfWar4/UserProfile.bytes":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winDocuments>/DawnOfWar4/game_settings.json":
+      tags:
+        - config
+      when:
+        - os: windows
   id:
     steamExtra:
       - 4759250
+  installDir:
+    DawnOfWar4: {}
+  launch:
+    "<base>/DawnOfWar4/DawnOfWar4.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 2272360
 "Warhammer 40,000: Dawn of War: Dark Crusade":
@@ -858584,6 +858707,19 @@ Winx Club:
       when:
         - os: windows
 "Winx Club: Moonlight Quest":
+  files:
+    "<home>/AppData/LocalLow/Balio Studio SRL/Winx Club - Moonlight Quest/*_steam.sav":
+      when:
+        - store: steam
+  id:
+    steamExtra:
+      - 5534070
+  installDir:
+    Winx Club - Moonlight Quest: {}
+  launch:
+    "<base>/WCMQ.exe":
+      - when:
+          - store: steam
   steam:
     id: 5189950
 Wipe Out VR:
