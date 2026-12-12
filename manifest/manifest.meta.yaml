@@ -1,8 +1,8 @@
-hash: 538e9adbbe281ef953e42058346aa1a53d50d0b17089f92aae2bdd4cfba8125b
-date: 2026-12-11
-timestamp: 1796998725
-version: v2026.12.11
-size_bytes: 17859653
-game_count: 53666
-upstream_commit: af54f373d5f525b1997f3b6191ae376a5d60000d
-upstream_date: 2026-12-11
+hash: 92acc87a11b0f909dd89f7cfb5d3eb30da398830b8bf2762b1d9c562bf9c728c
+date: 2026-12-12
+timestamp: 1797084688
+version: v2026.12.12
+size_bytes: 17861104
+game_count: 53670
+upstream_commit: 60fb9ee28a2ca8356a6e8ba8b5f390ed91bc2391
+upstream_date: 2026-12-12
