@@ -45573,6 +45573,13 @@ Apple Picker:
   id:
     steamExtra:
       - 4715760
+  installDir:
+    Apple Picker: {}
+  launch:
+    "<base>/Apple Picker.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 4573410
 Apple Pop:
@@ -49264,6 +49271,22 @@ Arktrum:
             store: steam
   steam:
     id: 1180960
+"Arktwend: The Forgotten Realm":
+  files:
+    "<base>/Morrowind.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Saves":
+      tags:
+        - save
+      when:
+        - os: windows
+  registry:
+    HKEY_LOCAL_MACHINE/SOFTWARE/WOW6432Node/Bethesda Softworks/Morrowind:
+      tags:
+        - config
 Arlo The Rabbit:
   id:
     lutris: arlo-the-rabbit
@@ -165947,6 +165970,23 @@ Crush Your Enemies:
         - save
       when:
         - os: windows
+  installDir:
+    Crush Zone Demolition Derby: {}
+  launch:
+    "<base>/CZDD.app/Contents/MacOS/Crush Zone Demolition Derby":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/Crush Zone Demolition Derby.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+    "<base>/Crush Zone Demolition Derby.x86_64":
+      - when:
+          - bit: 64
+            os: linux
+            store: steam
   registry:
     "HKEY_CURRENT_USER/Software/Desert Beagle/Crush Zone: Demolition Derby":
       tags:
@@ -235797,6 +235837,34 @@ Eden*:
             store: steam
   steam:
     id: 315810
+"Edenfall: Legacy of the First Wardens":
+  cloud:
+    steam: true
+  files:
+    "<winLocalAppData>/Edenfall/Saved/Config/Windows":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/Edenfall/Saved/SaveGames":
+      tags:
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: edenfall-legacy-of-the-first-wardens
+  installDir:
+    Edenfall: {}
+  launch:
+    "<base>/Edenfall.exe":
+      - when:
+          - store: steam
+      - arguments: "-dx11"
+        when:
+          - os: linux
+            store: steam
+  steam:
+    id: 2249060
 "Edengate: The Edge of Life":
   cloud:
     steam: true
@@ -286744,6 +286812,31 @@ Fossilized Wonders:
           - store: steam
   steam:
     id: 3671710
+Fostering Apocalypse:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Incisor Studios/Fostering Apocalypse/Saves/**/*.json":
+      when:
+        - os: windows
+          store: steam
+    "<home>/Library/Application Support/unity.IncisorStudios.FosteringApocalypse/*.json":
+      when:
+        - os: mac
+          store: steam
+  installDir:
+    Fostering Apocalypse: {}
+  launch:
+    "<base>/Fostering Apocalypse.app/Contents/MacOS/Fostering Apocalypse":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/Fostering Apocalypse.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 1667490
 Foto Flash:
   files:
     "<winLocalAppData>/FotoFlash":
@@ -550313,6 +550406,8 @@ Planet Explorers:
         - config
       when:
         - os: linux
+  id:
+    lutris: planet-explorers
   installDir:
     Planet Explorers: {}
   launch:
@@ -586983,6 +587078,7 @@ Reanimal:
       - 1265251347
       - 1432983998
       - 1740138148
+      - 2102105696
       - 2106070936
     lutris: reanimal
     steamExtra:
@@ -586992,6 +587088,7 @@ Reanimal:
       - 4351720
       - 4430060
       - 4733900
+      - 4733910
   installDir:
     REANIMAL: {}
   launch:
@@ -625049,8 +625146,19 @@ Sanitarium:
   steam:
     id: 284050
 Sanitarium Enhanced:
+  files:
+    "<home>/AppData/LocalLow/Ziggurat Interactive/Sanitarium/Steam/<storeUserId>":
+      when:
+        - store: steam
   gog:
     id: 1517593592
+  installDir:
+    Sanitarium Enhanced: {}
+  launch:
+    "<base>/Sanitarium.exe":
+      - when:
+          - bit: 64
+            store: steam
   steam:
     id: 4980620
 Sanitarium Rush:
@@ -723182,6 +723290,9 @@ Tainted Fate:
     id: 858250
 Tainted Grail:
   alias: "Tainted Grail: Conquest"
+"Tainted Grail: A King Foretold":
+  steam:
+    id: 5636180
 "Tainted Grail: Conquest":
   cloud:
     gog: true
@@ -783445,9 +783556,12 @@ Thief Simulator:
   gog:
     id: 2020235723
   id:
+    lutris: thief-simulator
     steamExtra:
       - 1840650
       - 2518240
+      - 4835600
+      - 4874500
   installDir:
     Thief Simulator: {}
   launch:
@@ -783489,6 +783603,10 @@ Thief Simulator 2:
 Thief Simulator 3:
   cloud:
     steam: true
+  id:
+    lutris: thief-simulator-3
+    steamExtra:
+      - 5100440
   steam:
     id: 3223070
 Thief Simulator VR:
