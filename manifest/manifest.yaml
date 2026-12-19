@@ -32553,7 +32553,12 @@ Aliens versus Predator:
     id: 3730
 Aliens versus Predator 2:
   files:
-    "<base>/Save/Player_0":
+    "<base>/Profiles/*.txt":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Save":
       tags:
         - save
       when:
@@ -35123,6 +35128,9 @@ Alum:
             store: steam
   steam:
     id: 338420
+Alundra:
+  steam:
+    id: 5678890
 Alvarok:
   installDir:
     Alvarok: {}
@@ -49218,6 +49226,10 @@ Arkheron:
           - bit: 64
             os: windows
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Bonfire Studios/Torch:
+      tags:
+        - config
   steam:
     id: 3333850
 "Arknights: Endfield":
@@ -87589,6 +87601,8 @@ Black Forest:
         - os: windows
   gog:
     id: 1342464301
+  id:
+    lutris: black-geyser-couriers-of-darkness
   installDir:
     Black Geyser Couriers of Darkness: {}
   launch:
@@ -172122,6 +172136,11 @@ Cyberpunk 2077:
     gog: true
     steam: true
   files:
+    "<base>/r6/config":
+      tags:
+        - config
+      when:
+        - os: windows
     "<home>/Library/Application Support/CD Projekt Red/Cyberpunk 2077":
       tags:
         - config
@@ -215877,6 +215896,24 @@ Drag Star!:
             store: steam
   steam:
     id: 1016630
+Draggable:
+  files:
+    "<home>/AppData/LocalLow/nomorevalid_cherrybyte/DRAGGABLE/Draggable":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/nomorevalid_cherrybyte/DRAGGABLE/Draggable/progress.json":
+      tags:
+        - config
+      when:
+        - os: windows
+  registry:
+    HKEY_CURRENT_USER/Software/nomorevalid_cherrybyte/DRAGGABLE:
+      tags:
+        - config
+  steam:
+    id: 5786220
 Draggo:
   files:
     "<base>/Game.ini":
@@ -243090,6 +243127,10 @@ Ender:
         - save
       when:
         - os: windows
+  id:
+    lutris: ender-lilies-quietus-of-the-knights
+    steamExtra:
+      - 1658570
   installDir:
     ENDER LILIES: {}
   launch:
@@ -243119,6 +243160,10 @@ Ender:
         - save
       when:
         - os: windows
+  id:
+    lutris: ender-magnolia-bloom-in-the-mist
+    steamExtra:
+      - 3424640
   installDir:
     ENDER MAGNOLIA: {}
   launch:
@@ -371209,6 +371254,18 @@ Incremental Epic Hero 2:
             store: steam
   steam:
     id: 1690710
+Incremental Factory:
+  cloud:
+    steam: true
+  files:
+    "<winAppData>/incremental-factory":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 2449430
 "Incubation: Time Is Running Out":
   files:
     "<base>/DATA":
@@ -489637,6 +489694,13 @@ NBA Hangtime:
 NBA Jam Extreme:
   id:
     lutris: nba-jam-extreme
+NBA Live 06:
+  files:
+    "<winDocuments>/NBA LIVE 06":
+      tags:
+        - save
+      when:
+        - os: windows
 NBA Live 07:
   files:
     "<winDocuments>/NBA LIVE 07":
@@ -510502,6 +510566,37 @@ Nuts:
             store: steam
   steam:
     id: 431680
+Nuvereth:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/nomorevalid/Nuvereth":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/Library/Application Support/nomorevalid/Nuvereth":
+      tags:
+        - save
+      when:
+        - os: mac
+    "<home>/Library/Preferences/unity.nomorevalid.Nuvereth.plist":
+      tags:
+        - config
+      when:
+        - os: mac
+    "<xdgConfig>/unity3d/nomorevalid/Nuvereth":
+      tags:
+        - config
+        - save
+      when:
+        - os: linux
+  registry:
+    HKEY_CURRENT_USER/Software/nomorevalid/Nuvereth:
+      tags:
+        - config
+  steam:
+    id: 5829510
 Nux:
   installDir:
     Nux: {}
@@ -514684,6 +514779,18 @@ Office Run:
             store: steam
   steam:
     id: 626010
+Office chair curling:
+  files:
+    "<winAppData>/OfficeChairCurling/datastore.json":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: office-chair-curling
+  steam:
+    id: 4483800
 Office lovers:
   installDir:
     Office lovers: {}
@@ -613354,6 +613461,25 @@ Rubico:
 "Rubik's Cube VR":
   steam:
     id: 948940
+Rubinite:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Cup Dog Games/Rubinite/Release":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/Library/Application Support/Cup Dog Games/Rubinite/Release":
+      tags:
+        - save
+      when:
+        - os: mac
+  id:
+    steamExtra:
+      - 4854050
+  steam:
+    id: 1845250
 "Ruby & Majesty: Treasure Team":
   cloud:
     steam: true
