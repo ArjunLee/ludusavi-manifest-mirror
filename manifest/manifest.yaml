@@ -38840,6 +38840,12 @@ Ancient Abyss:
   steam:
     id: 973450
 "Ancient Aliens: The Game":
+  files:
+    "C:/Users/<storeUserId>/AppData/Roaming/com.c5games.AncientAliens/Local Store/userData.txt":
+      tags:
+        - save
+      when:
+        - os: windows
   installDir:
     Ancient Aliens: {}
   launch:
@@ -132078,6 +132084,8 @@ Chessmaster Challenge:
         - save
       when:
         - os: windows
+  id:
+    lutris: chessmaster-grandmaster-edition
   installDir:
     Chessmaster Grandmaster Edition: {}
   launch:
@@ -215565,6 +215573,7 @@ Draconic Route:
   id:
     gogExtra:
       - 1207659250
+    lutris: dracula-4-shadow-of-the-dragon
   installDir:
     Dracula 5 The Blood Legacy: {}
   launch:
@@ -215595,6 +215604,7 @@ Draconic Route:
   id:
     gogExtra:
       - 1207659250
+    lutris: dracula-5-the-blood-legacy
   installDir:
     Dracula 5 The Blood Legacy: {}
   launch:
@@ -287792,8 +287802,14 @@ Foxus:
 Foxy Dumplings:
   cloud:
     steam: true
+  gog:
+    id: 1832049867
   id:
+    gogExtra:
+      - 2095469364
+    lutris: foxy-dumplings
     steamExtra:
+      - 4454370
       - 4731190
   steam:
     id: 4184130
@@ -353752,6 +353768,18 @@ Hoops VR:
     Hoops VR: {}
   steam:
     id: 487770
+"Hooters: Road Trip":
+  files:
+    "<base>/SAVE/<storeUserId>/<storeUserId>.PLR":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/VIDEO.CFG":
+      tags:
+        - config
+      when:
+        - os: windows
 Hop Step Sing! Astral Piece:
   installDir:
     Hop Step Sing! Astral Piece: {}
@@ -357042,6 +357070,10 @@ House of Velez Part 1:
         - save
       when:
         - os: windows
+  id:
+    lutris: house-of-velez-part-1
+    steamExtra:
+      - 1061740
   installDir:
     House of Velez part 1: {}
   launch:
@@ -571694,6 +571726,8 @@ Puzzle Pelago - A Drag & Drop Economy:
   steam:
     id: 1064540
 Puzzle Pirates:
+  id:
+    lutris: puzzle-pirates
   installDir:
     Puzzle Pirates: {}
   launch:
@@ -631415,6 +631449,15 @@ Seals of the Bygone:
         - os: windows
   id:
     lutris: search-and-rescue-vietnam-med-evac
+Search Party:
+  files:
+    "<home>/AppData/LocalLow/games by lum/SEARCH PARTY DIRECTORS CUT/saveData":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1418540
 Search and Rescue 2:
   files:
     "<base>/dat":
@@ -662014,6 +662057,17 @@ Sniper Hunter Adventure 3D:
             store: steam
   steam:
     id: 723190
+Sniper Killer:
+  files:
+    "<home>/AppData/LocalLow/Black Eyed Priest Games/Sniper Killer":
+      tags:
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: sniper-killer
+  steam:
+    id: 2389570
 Sniper Rust VR:
   installDir:
     Sniper Rust VR: {}
@@ -790481,7 +790535,23 @@ Tiny Force Deluxe:
   steam:
     id: 688620
 Tiny Fortress:
+  cloud:
+    steam: true
+  files:
+    "<root>/userdata/<storeUserId>/4352900/remote/tiny_fortress_v1_0_save.dat":
+      tags:
+        - config
+        - save
+      when:
+        - store: steam
+    "<winAppData>/Godot/app_userdata/Tiny Fortress/Tiny Fortress v1.0.save":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
   id:
+    lutris: tiny-fortress
     steamExtra:
       - 4613880
   installDir:
@@ -836893,6 +836963,12 @@ Visions of Mana:
         - save
       when:
         - os: windows
+    "<winLocalAppData>/Packages/39EA002F.VSIONSofMANA_n746a19ndrrjg/SystemAppData/wgs":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: microsoft
     "<winLocalAppData>/VisionsofMana/Saved/Config/WindowsNoEditor":
       tags:
         - config
