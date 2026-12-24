@@ -428,6 +428,7 @@ $1 Ride:
         - os: linux
   id:
     flatpak: com.play0ad.zeroad
+    lutris: 0-ad
 0 Day:
   installDir:
     0 Day: {}
@@ -15594,6 +15595,8 @@ ASPIS:
           store: steam
   id:
     lutris: aspis
+    steamExtra:
+      - 5585320
   installDir:
     ASPIS: {}
   launch:
@@ -61988,6 +61991,7 @@ Awaken - Astral Blade:
     id: 2096587778
   id:
     gogExtra:
+      - 1104986526
       - 1645760090
       - 1654718818
       - 1689105266
@@ -74428,6 +74432,12 @@ Battle of Kings VR:
     Battle of Kings VR: {}
   steam:
     id: 778250
+Battle of Rebels:
+  id:
+    steamExtra:
+      - 1339140
+  steam:
+    id: 2593810
 Battle of Red Cliffs VR:
   cloud:
     steam: true
@@ -100198,6 +100208,10 @@ Boomeroad:
     "<base>/BOOMEROAD.exe":
       - when:
           - store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Bandai Namco Studios Inc_/BOOMEROAD:
+      tags:
+        - config
   steam:
     id: 2512820
 Boon Boon:
@@ -104409,7 +104423,7 @@ Brawlhalla:
         - save
       when:
         - os: windows
-    "<winAppData>/BrawlhallaAir":
+    "<winAppData>/BrawlhallaAir/Local Store":
       tags:
         - save
       when:
@@ -122668,6 +122682,8 @@ Cars 2:
         - save
       when:
         - os: windows
+  id:
+    lutris: cars-2
   installDir:
     Cars 2: {}
   launch:
@@ -171960,6 +171976,9 @@ CyberRunner:
     CyberRunner: {}
   steam:
     id: 1117000
+"CyberSprawl: Survivors":
+  steam:
+    id: 5197750
 CyberTaxi:
   id:
     lutris: cybertaxi
@@ -214000,6 +214019,11 @@ Dota 2:
         - config
       when:
         - store: steam
+    "<root>/userdata/<storeUserId>/570/remote":
+      tags:
+        - config
+      when:
+        - store: steam
   id:
     steamExtra:
       - 652720
@@ -248568,6 +248592,16 @@ Escape Simulator:
         - save
       when:
         - os: windows
+    "<home>/AppData/LocalLow/Pine Studio/Escape Simulator/EscapeSimulatorSettings-*.bin":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Pine Studio/Escape Simulator/LevelSaves":
+      tags:
+        - save
+      when:
+        - os: windows
   id:
     steamExtra:
       - 1538700
@@ -267023,6 +267057,10 @@ Fart Simulator 2018:
           - bit: 64
             os: linux
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/SacriFACEStudio/Fart Simulator 2018:
+      tags:
+        - config
   steam:
     id: 719080
 Farthest Frontier:
@@ -268125,6 +268163,11 @@ Fate/EXTELLA:
             store: steam
   steam:
     id: 511680
+Fate/Extra Record:
+  cloud:
+    steam: true
+  steam:
+    id: 2155070
 Fate/Hollow Ataraxia Remastered:
   cloud:
     steam: true
@@ -303995,6 +304038,10 @@ Genital Jousting:
       - when:
           - os: windows
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Free Lives/Genital Jousting:
+      tags:
+        - config
   steam:
     id: 469820
 Genius Calculator:
@@ -339543,6 +339590,12 @@ Helldivers 2:
       when:
         - os: windows
           store: steam
+    "<root>/userdata/<storeUserId>/553850/remote/testament_new.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: steam
     "<winAppData>/Arrowhead/Helldivers2/saves":
       tags:
         - save
@@ -352067,7 +352120,9 @@ Hololive Treasure Mountain:
   cloud:
     steam: true
   files:
-    "<base>/SavesDir/.sav":
+    "<root>/userdata/<storeUserId>/2972990/remote":
+      tags:
+        - save
       when:
         - store: steam
   installDir:
@@ -352081,6 +352136,10 @@ Hololive Treasure Mountain:
       - when:
           - os: windows
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/BeXide Inc./TreasureMountain:
+      tags:
+        - config
   steam:
     id: 2972990
 Holomento:
@@ -359416,6 +359475,11 @@ HunieCam Studio:
     id: 426000
 HuniePop:
   files:
+    "<base>/huniepop_uncensored_patch.game":
+      tags:
+        - config
+      when:
+        - os: windows
     "<home>/.config/unity3d/HuniePot/HuniePop/*.game":
       tags:
         - save
@@ -391902,6 +391966,11 @@ Kaboom Monsters:
             store: steam
   steam:
     id: 461490
+Kaboomania:
+  cloud:
+    steam: true
+  steam:
+    id: 4355080
 Kabounce:
   cloud:
     steam: true
@@ -453583,6 +453652,11 @@ McPixel 3:
         - save
       when:
         - os: windows
+    "<winDocuments>/McPixel3/backup.json":
+      tags:
+        - config
+      when:
+        - os: windows
     "<winDocuments>/McPixel3/progress.json":
       tags:
         - config
@@ -467991,6 +468065,11 @@ Minion Masters:
   cloud:
     steam: true
   files:
+    "<root>/userdata/<storeUserId>/489520/remote/deckSavings":
+      tags:
+        - save
+      when:
+        - store: steam
     "<root>/userdata/<storeUserId>/489520/remote/profile_v1":
       tags:
         - save
@@ -501669,9 +501748,16 @@ Nickelodeon Splat Pack:
     id: 3509130
 Nicktoons & The Dice of Destiny:
   files:
-    "<winLocalAppData>/Dice/Saved/SaveGames/**/*.sav":
+    "<winLocalAppData>/Dice/Saved/Config/Windows/GameUserSettings.ini":
+      tags:
+        - config
       when:
-        - store: steam
+        - os: windows
+    "<winLocalAppData>/Dice/Saved/SaveGames/*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
   installDir:
     Nicktoons and The Dice of Destiny: {}
   launch:
@@ -580449,8 +580535,6 @@ Ragdoll Runners:
   steam:
     id: 404820
 Rage:
-  cloud:
-    steam: true
   files:
     "<base>/SAVES/base":
       tags:
@@ -637511,6 +637595,17 @@ Sex with Hitler 2:
   steam:
     id: 2194810
 Sex with Stalin:
+  files:
+    "<winLocalAppData>/SexWithStalin/Saved/Config/WindowsNoEditor/GameUserSettings.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/SexWithStalin/Saved/SaveGames":
+      tags:
+        - save
+      when:
+        - os: windows
   installDir:
     Sex with Stalin: {}
   launch:
@@ -714783,6 +714878,13 @@ Survival:
 Survival Ball:
   cloud:
     steam: true
+  files:
+    "<home>/AppData/LocalLow/Rockbyte/Survival Ball":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
   installDir:
     SurvivalBall: {}
   launch:
@@ -801657,9 +801759,29 @@ Toy Story:
         - os: windows
 "Toy Story 2: Buzz Lightyear to the Rescue":
   files:
-    "<base>/ToyXXX.sav":
+    "<base>/Toy200.sav":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Toy20[1-8].sav":
       tags:
         - save
+      when:
+        - os: windows
+    "<base>/Toy299.sav":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/scripts/ToyStory2Fix.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/toy2.cfg":
+      tags:
+        - config
       when:
         - os: windows
 "Toy Story 3: Complete Edition":
@@ -801709,6 +801831,8 @@ Toy Story Mania!:
         - save
       when:
         - os: windows
+  id:
+    lutris: toy-story-mania
   installDir:
     Toy Story Mania: {}
   launch:
