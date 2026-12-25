@@ -63170,6 +63170,11 @@ Azai - TD:
       - 3769110
   steam:
     id: 2994220
+"Azaran: The Demon Bottle":
+  id:
+    lutris: azaran-the-demon-bottle--1
+  steam:
+    id: 3895180
 "Azkend 2: The World Beneath":
   cloud:
     steam: true
@@ -95368,6 +95373,8 @@ Bloodsports.TV:
   steam:
     id: 692850
 "Bloodstained: The Scarlet Engagement":
+  id:
+    lutris: bloodstained-the-scarlet-engagement
   steam:
     id: 1883810
 "Bloodstone: An Epic Dwarven Tale":
@@ -206518,6 +206525,13 @@ Disney Villains Cursed Café:
             store: steam
   steam:
     id: 2439220
+"Disney's Active Play: The Lion King II - Simba's Pride":
+  files:
+    "<base>/HiScores.sav":
+      tags:
+        - save
+      when:
+        - os: windows
 "Disney's Aladdin":
   files:
     "<base>/SOUND.CFG":
@@ -217110,6 +217124,12 @@ Dragon Quest VII Reimagined:
   cloud:
     steam: true
   files:
+    "<winDocuments>/My Games/DRAGON QUEST VII/Steam/<storeUserId>/release/Saved/SaveGames/Book/GameSaveData*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: steam
     "<winDocuments>/My Games/DRAGON QUEST VII/Steam/<storeUserId>/release/Saved/SaveGames/GameSaveData*.sav":
       tags:
         - save
@@ -333995,6 +334015,22 @@ Hat Trick Header:
     Hat Trick Header: {}
   steam:
     id: 487730
+"Hatarake!: Working Hard! Even though I getting isekai'd!":
+  cloud:
+    steam: true
+  files:
+    "<base>/www/save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/www/save/config.rgpsave":
+      tags:
+        - config
+      when:
+        - os: windows
+  steam:
+    id: 4484350
 Hatch:
   installDir:
     HATCH: {}
@@ -750467,6 +750503,11 @@ The Forest Quartet:
         - save
   steam:
     id: 1620720
+The Forest Watches:
+  id:
+    lutris: the-forest-watches
+  steam:
+    id: 4180230
 The Forest of Doom:
   cloud:
     steam: true
@@ -761809,12 +761850,7 @@ The Lion King:
       tags:
         - config
 "The Lion King II: Simba's Pride - Active Play":
-  files:
-    "<base>/HiScores.sav":
-      tags:
-        - save
-      when:
-        - os: windows
+  alias: "Disney's Active Play: The Lion King II - Simba's Pride"
 "The Lion King II: Simba's Pride GameBreak!":
   files:
     "<base>/HiScores.sav":
