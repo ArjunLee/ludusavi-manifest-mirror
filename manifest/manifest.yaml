@@ -40554,6 +40554,8 @@ Angry Video Game Nerd Adventures:
         - os: windows
   id:
     lutris: angry-video-game-nerd-adventures
+    steamExtra:
+      - 409750
   installDir:
     Angry Video Game Nerd Adventures: {}
   launch:
@@ -66640,6 +66642,8 @@ Bad Day L.A.:
         - save
       when:
         - os: windows
+  id:
+    lutris: american-mcgee-presents-bad-day-la
 "Bad Dream: Afterlife":
   cloud:
     steam: true
@@ -124107,6 +124111,9 @@ Castle Woodwarf 2:
             store: steam
   steam:
     id: 1065580
+Castle in The Clouds:
+  steam:
+    id: 1281160
 Castle in the Darkness:
   files:
     "<base>/citdt":
@@ -186815,6 +186822,15 @@ Deadly Kingdom:
 Deadly Metal:
   steam:
     id: 513540
+Deadly Night:
+  files:
+    "<home>/AppData/LocalLow/Cubyte Games/Deadly Night":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 2026880
 Deadly Path:
   installDir:
     Deadly Path: {}
@@ -221897,6 +221913,9 @@ Drink the Ocean:
         - save
       when:
         - os: windows
+  id:
+    steamExtra:
+      - 5870080
   steam:
     id: 3498670
 Drinks With Abbey:
@@ -310794,19 +310813,19 @@ Go Kart Survival:
     id: 713570
 Go Mecha Ball:
   cloud:
+    epic: true
     steam: true
   files:
-    "<home>/.config/unity3d/GMBSaveData/<storeUserId>/WhalePeakGames/GoMechaBall/GMBSaveData/<storeUserId>/*.bin":
+    "<home>/AppData/LocalLow/WhalePeakGames/GoMechaBall/GMBSaveData":
+      tags:
+        - config
+        - save
       when:
-        - os: linux
-          store: steam
-    "<home>/AppData/LocalLow/WhalePeakGames/GoMechaBall/GMBSaveData/<storeUserId>/*.bin":
-      when:
-        - store: steam
-    "<xdgData>/unity3d/GMBSaveData/<storeUserId>/WhalePeakGames/GoMechaBall/GMBSaveData/<storeUserId>/*.bin":
-      when:
-        - os: linux
-          store: steam
+        - os: windows
+  id:
+    lutris: go-mecha-ball
+    steamExtra:
+      - 2717500
   installDir:
     Go Mecha Ball: {}
   launch:
@@ -356274,10 +356293,11 @@ Hotel Spring:
     id: 818990
 "Hotel Transylvania 3: Monsters Overboard":
   files:
-    "<home>/AppData/LocalLow/Outright Games Ltd/Hotel Transylvania 3/*.sav":
+    "<home>/AppData/LocalLow/Outright Games Ltd/Hotel Transylvania 3":
+      tags:
+        - save
       when:
         - os: windows
-          store: steam
   installDir:
     Hotel Transylvania 3 Monsters Overboard: {}
   launch:
@@ -372029,6 +372049,8 @@ Indika:
     lutris: indika
     steamExtra:
       - 2786570
+      - 2789950
+      - 2789960
   installDir:
     INDIKA: {}
   launch:
@@ -464001,19 +464023,7 @@ Might & Magic X - Legacy:
   steam:
     id: 256410
 "Might & Magic: Fates TCG":
-  id:
-    lutris: might-and-magic-fates-the-trading-card-game
-  installDir:
-    FATES: {}
-  launch:
-    "<base>/fates.exe":
-      - arguments: "--steam"
-        when:
-          - bit: 64
-            os: windows
-            store: steam
-  steam:
-    id: 3918850
+  alias: "Might and Magic: The Card Game"
 Might & Mayhem:
   installDir:
     Might & Mayhem: {}
@@ -464184,6 +464194,20 @@ Might and Magic IX:
   id:
     gogExtra:
       - 1207658788
+"Might and Magic: The Card Game":
+  id:
+    lutris: might-and-magic-fates-the-trading-card-game
+  installDir:
+    FATES: {}
+  launch:
+    "<base>/fates.exe":
+      - arguments: "--steam"
+        when:
+          - bit: 64
+            os: windows
+            store: steam
+  steam:
+    id: 3918850
 "Might and Magic: World of Xeen":
   cloud:
     gog: true
@@ -466223,6 +466247,17 @@ Mindnight:
         - config
   steam:
     id: 667870
+Minds Beneath Us:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/BearBone/MindsBeneathUs/save":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1610440
 Minds Eyes:
   installDir:
     Minds Eyes: {}
@@ -613863,6 +613898,7 @@ Rubinite:
   files:
     "<home>/AppData/LocalLow/Cup Dog Games/Rubinite/Release":
       tags:
+        - config
         - save
       when:
         - os: windows
@@ -631311,6 +631347,7 @@ Sea of Solitude:
     id: 1225590
 Sea of Stars:
   cloud:
+    epic: true
     steam: true
   files:
     "<home>/AppData/LocalLow/Sabotage Studio/Sea of Stars":
@@ -702840,6 +702877,10 @@ Sublevel Zero Redux:
         - os: windows
   gog:
     id: 1443519435
+  id:
+    lutris: sublevel-zero
+    steamExtra:
+      - 405460
   installDir:
     Sublevel Zero: {}
   launch:
